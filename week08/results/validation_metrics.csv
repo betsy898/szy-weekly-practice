@@ -1,0 +1,3 @@
+﻿model,split,n_samples,mae,rmse
+LSTM,validation,2880,0.5975462746289041,0.9141534791288239
+single_head_attention,validation,2880,1.2389180029431979,1.5943477451218457

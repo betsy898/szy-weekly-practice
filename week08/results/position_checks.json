@@ -1,0 +1,48 @@
+{
+  "target_time": "2017-06-26 00:00:00",
+  "target_index": 8640,
+  "swapped_positions_one_based": [
+    3,
+    18
+  ],
+  "swapped_times": [
+    "2017-06-25 02:00:00",
+    "2017-06-25 17:00:00"
+  ],
+  "original_temperatures": [
+    21.525999069213867,
+    21.38500022888184
+  ],
+  "swapped_temperatures": [
+    21.38500022888184,
+    21.525999069213867
+  ],
+  "position_values": [
+    0.08695652335882187,
+    0.739130437374115
+  ],
+  "no_position_last_query_max_difference": 0.0,
+  "no_position_permuted_weights_max_difference": 1.1175870895385742e-08,
+  "position_unchanged_after_swap": true,
+  "parameters_unchanged": true,
+  "checkpoint_sha256_unchanged": true,
+  "practice_one_checks_sha256_unchanged": true,
+  "comparison": [
+    {
+      "scenario": "no_position",
+      "original_prediction": 20.558067392749972,
+      "swapped_prediction": 20.558067392749972,
+      "prediction_difference_swapped_minus_original": 0.0,
+      "z_max_absolute_difference": 2.9802322387695312e-08,
+      "z_l2_difference": 2.9802322387695312e-08
+    },
+    {
+      "scenario": "with_position",
+      "original_prediction": 20.18675520275896,
+      "swapped_prediction": 20.186200310329557,
+      "prediction_difference_swapped_minus_original": -0.0005548924294025426,
+      "z_max_absolute_difference": 0.0004932135343551636,
+      "z_l2_difference": 0.0010495941387489438
+    }
+  ]
+}

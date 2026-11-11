@@ -1,0 +1,40 @@
+{
+  "window_start": "2017-06-25 00:00:00",
+  "window_end": "2017-06-25 23:00:00",
+  "target_time": "2017-06-26 00:00:00",
+  "target_index": 8640,
+  "best_epoch": 37,
+  "best_validation_mse": 0.030186504125595093,
+  "train_mean": 17.1282616982271,
+  "train_std": 9.176491024944335,
+  "score_24_3": 2.643552780151367,
+  "weight_24_3": 0.04505104571580887,
+  "last_row_sum": 1.0,
+  "max_row_sum_error": 1.1920928955078125e-07,
+  "z_max_error": 4.470348358154297e-08,
+  "first_batch": {
+    "gradient_norms": {
+      "query": 0.015162928029894829,
+      "key": 0.023006770759820938,
+      "value": 4.560299396514893
+    },
+    "value_unchanged_after_backward": true,
+    "value_changed_after_step": true
+  },
+  "metrics": [
+    {
+      "model": "LSTM",
+      "split": "validation",
+      "n_samples": 2880,
+      "mae": 0.5975462746289041,
+      "rmse": 0.9141534791288239
+    },
+    {
+      "model": "single_head_attention",
+      "split": "validation",
+      "n_samples": 2880,
+      "mae": 1.2389180029431979,
+      "rmse": 1.5943477451218457
+    }
+  ]
+}

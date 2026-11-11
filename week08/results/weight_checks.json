@@ -1,0 +1,25 @@
+{
+  "target_time": "2017-06-26 00:00:00",
+  "original_prediction_difference_scaled": 0.0,
+  "average_z_difference": 1.1920928955078125e-07,
+  "last_hour_z_difference": 0.0,
+  "weight_sums": {
+    "original": 1.0,
+    "average": 1.0,
+    "last_hour": 1.0
+  },
+  "original_last_hour_weight": 0.032355643808841705,
+  "z_difference_from_original_l2": {
+    "original": 0.0,
+    "average": 0.014204018749296665,
+    "last_hour": 0.14354000985622406
+  },
+  "prediction_difference_from_original_raw": {
+    "original": 0.0,
+    "average": -0.05221923368501503,
+    "last_hour": -0.5277073495319036
+  },
+  "parameters_unchanged": true,
+  "checkpoint_sha256_unchanged": true,
+  "practice_one_checks_sha256_unchanged": true
+}
