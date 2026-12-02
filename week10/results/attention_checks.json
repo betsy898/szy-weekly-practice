@@ -1,0 +1,76 @@
+{
+  "window": {
+    "row": 0,
+    "target_index": 8640,
+    "window_start": "2017-06-25 00:00:00",
+    "window_end": "2017-06-25 23:00:00",
+    "target_time": "2017-06-26 00:00:00",
+    "actual_ot": 20.96299934387207
+  },
+  "seed": 42,
+  "heads": {
+    "copied": {
+      "max_weight_difference": 0.0,
+      "max_readout_difference": 0.0
+    },
+    "independent": {
+      "max_weight_difference": 8.225440979003906e-06,
+      "max_readout_difference": 0.9094876050949097
+    },
+    "shapes": {
+      "A1": [
+        1,
+        24,
+        24
+      ],
+      "A2": [
+        1,
+        24,
+        24
+      ],
+      "Z1": [
+        1,
+        24,
+        8
+      ],
+      "Z2": [
+        1,
+        24,
+        8
+      ],
+      "concat": [
+        1,
+        24,
+        16
+      ],
+      "input": [
+        1,
+        24,
+        16
+      ],
+      "projected_output": [
+        1,
+        24,
+        16
+      ]
+    }
+  },
+  "mask": {
+    "query_hour": 6,
+    "modified_hour": 18,
+    "standardized_ot_increase": 1.0,
+    "raw_ot_increase": 9.176491024944335,
+    "off": {
+      "hour18_weight": 0.04168282076716423,
+      "max_future_weight": 0.0417928546667099,
+      "row_sum": 1.0,
+      "hour6_output_max_difference": 0.012238144874572754
+    },
+    "on": {
+      "hour18_weight": 0.0,
+      "max_future_weight": 0.0,
+      "row_sum": 1.0,
+      "hour6_output_max_difference": 0.0
+    }
+  }
+}

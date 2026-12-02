@@ -1,0 +1,138 @@
+{
+  "window": {
+    "row": 0,
+    "target_index": 8640,
+    "window_start": "2017-06-25 00:00:00",
+    "window_end": "2017-06-25 23:00:00",
+    "target_time": "2017-06-26 00:00:00",
+    "actual_ot": 20.96299934387207
+  },
+  "train_n_samples": 8616,
+  "validation_n_samples": 2880,
+  "train_mean": 17.1282616982271,
+  "train_std": 9.176491024944335,
+  "best_epoch": 33,
+  "best_validation_mse": 0.009740732610225677,
+  "first_batch_gradient_norms": {
+    "attention.head1.query.weight": 0.007404696196317673,
+    "readout.weight": 5.840682506561279
+  },
+  "before_training": {
+    "shapes": {
+      "X": [
+        1,
+        24,
+        16
+      ],
+      "M": [
+        1,
+        24,
+        16
+      ],
+      "H": [
+        1,
+        24,
+        16
+      ],
+      "F": [
+        1,
+        24,
+        16
+      ],
+      "E": [
+        1,
+        24,
+        16
+      ],
+      "last": [
+        1,
+        16
+      ],
+      "input": [
+        1,
+        24,
+        1
+      ],
+      "prediction": [
+        1,
+        1
+      ]
+    },
+    "prediction_scaled": -0.3991459608078003,
+    "prediction_raw": 13.465502371231537
+  },
+  "restored_model": {
+    "shapes": {
+      "X": [
+        1,
+        24,
+        16
+      ],
+      "M": [
+        1,
+        24,
+        16
+      ],
+      "H": [
+        1,
+        24,
+        16
+      ],
+      "F": [
+        1,
+        24,
+        16
+      ],
+      "E": [
+        1,
+        24,
+        16
+      ],
+      "last": [
+        1,
+        16
+      ],
+      "input": [
+        1,
+        24,
+        1
+      ],
+      "prediction": [
+        1,
+        1
+      ]
+    },
+    "prediction_scaled": 0.3832739591598511,
+    "prediction_raw": 20.645371744552353
+  },
+  "validation_metrics": [
+    {
+      "model": "last_value",
+      "n_samples": 2880,
+      "mae": 0.6082382139232422,
+      "rmse": 0.9252710736968028,
+      "source": "week07/results/predictions.csv"
+    },
+    {
+      "model": "week07_lstm",
+      "n_samples": 2880,
+      "mae": 0.597546274628904,
+      "rmse": 0.9141534791288238,
+      "source": "week07/results/predictions.csv, epoch 39"
+    },
+    {
+      "model": "week08_single_head",
+      "n_samples": 2880,
+      "mae": 1.2389180029431979,
+      "rmse": 1.5943477451218457,
+      "source": "week08/results/attention_best.pt, epoch 37"
+    },
+    {
+      "model": "week10_encoder",
+      "n_samples": 2880,
+      "mae": 0.5947533698545562,
+      "rmse": 0.9056751913981985,
+      "source": "week10/results/encoder_best.pt, epoch 33"
+    }
+  ]
+}
