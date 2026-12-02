@@ -1,0 +1,185 @@
+{
+  "sklearn_version": "1.7.2",
+  "data": {
+    "seed": 42,
+    "counts": {
+      "train": [
+        42,
+        29
+      ],
+      "validation": [
+        14,
+        10
+      ],
+      "test": [
+        15,
+        9
+      ]
+    },
+    "scaler_mean": [
+      12.63394366197183,
+      550.7887323943662
+    ],
+    "scaler_scale": [
+      0.6971743348431977,
+      132.53592821347448
+    ],
+    "example_row": 107,
+    "example_label": 0
+  },
+  "configurations": {
+    "raw_k7": {
+      "k": 7,
+      "feature_scale": "raw",
+      "example": {
+        "prediction": 0,
+        "votes": [
+          5,
+          2
+        ],
+        "neighbors": [
+          {
+            "rank": 1,
+            "row": 92,
+            "label": 0,
+            "distance": 7.000064285419099
+          },
+          {
+            "rank": 2,
+            "row": 116,
+            "label": 0,
+            "distance": 7.057619995437555
+          },
+          {
+            "rank": 3,
+            "row": 151,
+            "label": 1,
+            "distance": 8.00030624413841
+          },
+          {
+            "rank": 4,
+            "row": 90,
+            "label": 0,
+            "distance": 8.02555917055005
+          },
+          {
+            "rank": 5,
+            "row": 156,
+            "label": 1,
+            "distance": 8.078019559273176
+          },
+          {
+            "rank": 6,
+            "row": 77,
+            "label": 0,
+            "distance": 12.032223402181328
+          },
+          {
+            "rank": 7,
+            "row": 66,
+            "label": 0,
+            "distance": 14.005431089402425
+          }
+        ]
+      },
+      "validation": {
+        "n_samples": 24,
+        "tn": 10,
+        "fp": 4,
+        "fn": 4,
+        "tp": 6,
+        "positive_f1": 0.6
+      }
+    },
+    "standardized_k7": {
+      "k": 7,
+      "feature_scale": "standardized",
+      "example": {
+        "prediction": 1,
+        "votes": [
+          3,
+          4
+        ],
+        "neighbors": [
+          {
+            "rank": 1,
+            "row": 92,
+            "label": 0,
+            "distance": 0.06812612840186942
+          },
+          {
+            "rank": 2,
+            "row": 151,
+            "label": 1,
+            "distance": 0.11715235395053898
+          },
+          {
+            "rank": 3,
+            "row": 171,
+            "label": 1,
+            "distance": 0.1535852985003107
+          },
+          {
+            "rank": 4,
+            "row": 131,
+            "label": 1,
+            "distance": 0.39126950589270904
+          },
+          {
+            "rank": 5,
+            "row": 67,
+            "label": 0,
+            "distance": 0.5287572263353114
+          },
+          {
+            "rank": 6,
+            "row": 59,
+            "label": 0,
+            "distance": 0.5570689432628116
+          },
+          {
+            "rank": 7,
+            "row": 132,
+            "label": 1,
+            "distance": 0.5583764607975465
+          }
+        ]
+      },
+      "validation": {
+        "n_samples": 24,
+        "tn": 11,
+        "fp": 3,
+        "fn": 0,
+        "tp": 10,
+        "positive_f1": 0.8695652173913043
+      }
+    },
+    "standardized_k1": {
+      "k": 1,
+      "feature_scale": "standardized",
+      "example": {
+        "prediction": 0,
+        "votes": [
+          1,
+          0
+        ],
+        "neighbors": [
+          {
+            "rank": 1,
+            "row": 92,
+            "label": 0,
+            "distance": 0.06812612840186942
+          }
+        ]
+      },
+      "validation": {
+        "n_samples": 24,
+        "tn": 10,
+        "fp": 4,
+        "fn": 1,
+        "tp": 9,
+        "positive_f1": 0.782608695652174
+      }
+    }
+  }
+}
